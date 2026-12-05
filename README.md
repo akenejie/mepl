@@ -27,6 +27,10 @@ The current copyright law treats information as a physical object, justifying ma
 
 Creation, fundamentally, is not about "working hard to be recognized by others." It should be an Adlerian end in itself: "Enjoy it yourself first; if others recognize it, that's just a bonus."
 
+そもそも介入の初手を打ったのは著作権法であり、MEPLの制限は他者への介入ではなく、その強制に対する拒否にほかなりません。
+
+It was copyright law that made the first move of intervention in the first place; MEPL's restrictions are not an intervention into others, but simply a refusal of that coercion.
+
 MEPLは、情報を私有財産として扱う誤った現実に対抗するハッキング装置です。将来、著作権法という概念が消え去り、情報が特定の物理媒体に独占されなくなったとき、このライセンスは不要となります。その日こそが「武装解除」の時です。
 
 MEPL is a hacking device designed to counter the false reality of treating information as private property. In the future, when the very concept of copyright law disappears and information is no longer monopolized by specific physical media, this license will become unnecessary. That day will be the moment of "disarmament."
