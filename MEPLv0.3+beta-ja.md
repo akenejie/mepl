@@ -1,5 +1,5 @@
-# 物理的等価交換パブリックライセンス（MEPL）
-### Material Equivalence Public License (MEPL)
+# 物理的等価交換パブリックライセンス
+### Material Equivalence Public License
 Version 0.3+ (beta)
 
 Copyright © 2026 アケネＪ / Akenejie
