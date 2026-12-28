@@ -19,7 +19,7 @@ Information does not diminish when copied. Creation is an end in itself. A donat
 
 **Copyright law is evil. Violation and evil are not the same thing.**
 
-現行の著作権法は、情報をモノのように扱い、広告や「映え（バエ）」でカネを稼ぐことを正当化します。それは人々のコンテンツへの依存症を搾取し、他人の顔色をうかがう「強化学習的な忖度」を生み出しています。
+現行の著作権法は、情報をモノのように扱い、広告や「映え（バエ）」でカネを稼ぐことを正当化します。それは人々のコンテンツへの依存症を搾取し、他人の顔色をうかがう「忖度（外部報酬に従う強化学習の表れ）」を生み出しています。
 
 The current copyright law treats information as a physical object, justifying making money off advertisements and social media vanity (clout). This exploits people's addiction to content and breeds a culture of "reinforcement-learning-like pandering," where creators constantly seek external validation.
 
