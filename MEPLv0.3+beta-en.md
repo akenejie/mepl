@@ -151,7 +151,13 @@ The Work Data is provided "as is". To the extent permitted by applicable law, no
 2. Enforcement may be carried out by each rightsholder and co-author individually. No particular governing organization is required.
 3. This license is not a waiver of the copyright granted under copyright law. It includes no dedication to the public domain.
 4. The terms of this License (reproduction, distribution, public transmission, adaptation, etc.) are not limited to the statutory terms of any particular jurisdiction. Using the concepts of "propagation" and "conveyance" as defined in Article 1.10 and 1.11, this License is interpreted to have the maximum effect possible under the law of each jurisdiction, covering all acts by which others acquire or modify the Work Data, or enable third parties to do so.
-5. If any provision of this License is held unenforceable in a particular jurisdiction, that provision shall be interpreted in a limited manner to the nearest enforceable content consistent with the intent of this License, to the extent permitted by applicable law. Even if the provision cannot be made enforceable through such interpretation, this does not affect the remaining provisions or the effectiveness of the other provisions in that jurisdiction.
+5. If any provision of this License is held invalid or unenforceable in a particular jurisdiction, that provision shall be interpreted in a limited manner to the nearest enforceable content consistent with the intent of this License, to the extent permitted by applicable law. Even if the provision cannot be made enforceable through such interpretation, except as provided in the following paragraph, this does not affect the effectiveness of the other provisions, or of the remaining provisions in that jurisdiction.
+
+	However, where all or part of a provision specified in one of the following items is held invalid or unenforceable in a particular jurisdiction and is not made enforceable in its entirety through limited interpretation, the acts specified in the corresponding item shall be excluded from the scope of the license granted under Article 2 in that jurisdiction.
+
+	a) The provisions of Article 3 (including the related definitions in Article 1 and the provisions in Article 4 that deem money or other economic value to have been demanded as Consideration): selling or otherwise providing the Covered Work Data for any Consideration (including acts falling under the exceptions set forth in Article 3.4).
+
+	b) The provisions of Article 6: providing the Covered Work Data embedded in a hardware product or the like, whether paid or free of charge (including acts falling under the permission set forth in Article 3.2 or Article 3.4.a).
 
 ## Article 11 (Abolition of Copyright Law and Disarmament)
 
