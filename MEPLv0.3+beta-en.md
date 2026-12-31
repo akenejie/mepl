@@ -155,9 +155,9 @@ The Work Data is provided "as is". To the extent permitted by applicable law, no
 
 	However, where all or part of a provision specified in one of the following items is held invalid or unenforceable in a particular jurisdiction and is not made enforceable in its entirety through limited interpretation, the acts specified in the corresponding item shall be excluded from the scope of the license granted under Article 2 in that jurisdiction.
 
-	a) The provisions of Article 3 (including the related definitions in Article 1 and the provisions in Article 4 that deem money or other economic value to have been demanded as Consideration): selling or otherwise providing the Covered Work Data for any Consideration (including acts falling under the exceptions set forth in Article 3.4).
+	a) The definition provisions of Article 1, or the provisions of Article 3 or Article 4: any act of obtaining money (or a property interest convertible into monetary value), directly or indirectly, through the use of works under the applicable law to which this License is attached (including derivative works based thereon; hereinafter in this Paragraph, "Statutory Works").
 
-	b) The provisions of Article 6: providing the Covered Work Data embedded in a hardware product or the like, whether paid or free of charge (including acts falling under the permission set forth in Article 3.2 or Article 3.4.a).
+	b) The provisions of Article 6: providing Statutory Works to third parties, whether paid or free of charge, by incorporating them into or recording them on hardware products or other tangible objects.
 
 ## Article 11 (Abolition of Copyright Law and Disarmament)
 
